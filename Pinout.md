@@ -15,7 +15,7 @@ UART Port to see Debug messages
 
 1. RX
 2. TX
-3. GND (introduced in HW_VERSION 2)
+3. *GND (introduced in HW_VERSION 2)*
 
 ## J3 - Tip detection
 
