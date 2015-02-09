@@ -27,6 +27,7 @@ As your AVR now runs at 8 MHz you can change your programmer back to Fast progra
 
 	make program
 
+## Unit-Tests
 If you like to run one of our software tests (eg. test-display.c) you could do so with
 
 	TARGET=tests/test-display make program
