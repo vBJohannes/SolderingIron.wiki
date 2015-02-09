@@ -5,9 +5,11 @@ If sth. is unclear or missing please create an [Issue](https://github.com/debaal
 
 The project's pcb is currently beta and under development. As soon as a working version is available there will be a release for version 1.0 including all changes, which are necessary to make it work.
 
-# Details
+## Details
 * [[Pinout]]
 * [[Soldering Tipps]]
 * [[Programming]]
 * [[Casing]]
 * [[Special parts needed]]
+
+## [[FAQ]]
