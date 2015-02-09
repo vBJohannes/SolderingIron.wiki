@@ -10,8 +10,8 @@ TODO
 * avrdude
 
 ## Initial Setup
-The first time programming you have to flash the correct FUSE-Bits to set the CPU-Clock to 8MHz.
-Therefore set the Jumper/Switch at your Programmer to Slow programming.
+When programming the AVR the very first time you have to flash the correct FUSE-Bits to set the CPU-Clock to 8 MHz.
+Therefore set the Jumper/Switch on your Programmer to Slow programming.
 Open a Terminal Window and change the working directory to a place were you want to store the code.
 After that run the following commands.
 
@@ -19,10 +19,12 @@ After that run the following commands.
 	cd Firmware/build/
 	make fuses
 
-If a message appears witch asks you that whether you want to change FUSES back - select **no**!
+If a message appears which asks you whether you want to change FUSES back - select **no**!
 It worked all right if you continue with the next section and no error appears.
 
 ## Programming
+As your AVR now runs at 8 MHz you can change your programmer back to Fast programming.
+
 	make program
 
 If you like to run one of our software tests (eg. test-display.c) you could do so with
