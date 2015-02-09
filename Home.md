@@ -10,5 +10,3 @@ The project's pcb is currently beta and under development. As soon as a working 
 * [[Soldering Tipps]]
 * [[Programming]]
 * [[Caseing]]
-
-# [[History]]
