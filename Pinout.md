@@ -1,12 +1,13 @@
 ## J1 - Tip Connector
 
 1. ADC7 (future use)
-2. Tip Tempterature Sensor
+2. Tip Temperature Sensor (Thermocouple)
 3. GND
 4. GND
-5. 12V switched power
-6. 12V switched power
+5. 12V PWM output for heating
+6. 12V PWM output for heating
 
+Pin 3/4 and 5/6 have the same signal to increase the maximum current.
 
 ## J2 - UART
 UART Port to see Debug messages
