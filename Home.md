@@ -9,4 +9,4 @@ The project's pcb is currently beta and under development. As soon as a working 
 * [[Pinout]]
 * [[Soldering Tipps]]
 * [[Programming]]
-* [[Caseing]]
+* [[Casing]]
