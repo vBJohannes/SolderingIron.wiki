@@ -11,5 +11,6 @@ The project's pcb is currently beta and under development. As soon as a working 
 * [[Programming]]
 * [[Casing]]
 * [[Special parts needed]]
+* [[Changes made from first Design]]
 
 ## [[FAQ]]
