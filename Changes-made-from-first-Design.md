@@ -1,4 +1,4 @@
-### All the changes of the initial layout:<br><br>
+### All the changes on the initial design:<br><br>
 **Addressed in [#4](https://github.com/debaal/SolderingIron/issues/4).**
 ![](https://github.com/debaal/SolderingIron/blob/master/Hardware/img/aref.jpg)<br><br><br><br>
 
