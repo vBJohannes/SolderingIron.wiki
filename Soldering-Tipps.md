@@ -1,5 +1,5 @@
 # Hardware fixes
-## on HW_VERSION 1
+## on development hardware to be compatible to HW_VERSION 10
 ### Temperature Measure Low Pass
 add a ```1k``` resistor **TODO more details**
 
