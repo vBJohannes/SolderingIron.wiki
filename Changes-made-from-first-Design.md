@@ -9,3 +9,6 @@
 
 **Addressed in [#56](https://github.com/debaal/SolderingIron/issues/56).**
 ![](https://github.com/debaal/SolderingIron/blob/master/Hardware/img/hall.jpg)<br><br><br><br>
+
+**Addressed in [#60](https://github.com/debaal/SolderingIron/issues/60).**
+Change 6-pin header to a 7-pin header.
