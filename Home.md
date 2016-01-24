@@ -12,5 +12,6 @@ The project's pcb is currently beta and under development. As soon as a working 
 * [[Casing]]
 * [[Special parts needed]]
 * [[Changes made from first Design]]
+* [[Assemble SolderIron]]
 
 ## [[FAQ]]
