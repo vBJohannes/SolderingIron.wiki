@@ -1,15 +1,18 @@
+Hardware rev 1.3 (HW_VERSION 13) older see history or schematics
+
 ## J1 - Tip Connector
-
-1. ADC7 (future use)
+1. VCC (5V)
 2. Tip Temperature Sensor (Thermocouple)
-3. GND
-4. GND
-5. 12V PWM output for heating
-6. 12V PWM output for heating
+3. 12V PWM output for heating
+4. 12V PWM output for heating
+5. GND
+6. GND
+7. GND
+8. Hall Sensor (ADC1)
 
-Pin 3/4 and 5/6 have the same signal to increase the maximum current.
+Some pins have the same signal to increase the maximum current.
 
-## J2 - UART
+## UART
 UART Port to see Debug messages
 
 (names are from microcontrollers point of view)
@@ -18,17 +21,18 @@ UART Port to see Debug messages
 2. TX
 3. *GND (introduced in HW_VERSION 2)*
 
-## J3 - Tip detection
+## J2 - Future use
+1. PC3
+2. PC2
+3. GND
 
-1. out
-2. 12V
+## I2C
+1. VCC (5V)
+2. SDA
+3. SCL
+4. GND
 
-## J4 - Future use
-1. PD5
-2. PD6
-3. PD7
-
-## J5 - Power
+## Power
 1. 12V
 2. 12V
 3. GND
